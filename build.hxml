@@ -2,6 +2,8 @@
 -main Hix 
 -cp src
 
+-Os
+
 # Resource embedding
 --resource text_resources/default.json
 --resource text_resources/help.txt
@@ -12,9 +14,8 @@
 
 # Release optimizations
 -dce full
--D analyzer-optimize
--D release
 -D no-traces
+-D dynamic-interface-closures
 
 # Windows Binary flags
 -D HXCPP_M64
